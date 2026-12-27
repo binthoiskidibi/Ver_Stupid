@@ -1,7 +1,7 @@
 {
     "version":  "5.0.0",
     "download":  "https://raw.githubusercontent.com/binthoiskidibi/Ver_Stupid/main/WapeHub.exe",
-    "sha256":  "0a390f5adbf30e9da15b2e29866ed68ec4ae9b262510a139cc4b0f63e2296d48",
+    "sha256":  "3f393309f27e7a37848e70179e0372340b5f9eada94eae35b747341ecee5ea95",
     "engine":  "rust",
     "architecture":  "x86_64"
 }
